@@ -1,0 +1,17 @@
+- model box: length 0.383 m, width 1.031 m, height 1.200 m (biped)
+- the -45° picture agrees with the front and side outlines 99%, moved 0.4 cm sideways to fit
+- the 45° picture agrees with the front and side outlines 99%, moved -0.9 cm sideways to fit
+- 2 picture(s) taken at an angle used for shape and colour: -45°, 45°
+- shoulders placed where the arm meets the body (z=0.719, y=±0.145) instead of below the narrowest point under the head (z=0.801)
+- skeleton (biped): crotch z=0.339, neck z=0.803, shoulders z=0.719 y=±0.206, hands at y=±0.494 z=0.394, feet y=±0.140
+- 19 bone joints were thinned to stay inside the outlines
+- face template: a nose 9.3 cm long standing out 4.3 cm, taken out of the side outline and added back narrow
+- sculpta built the model in 7.2 s
+- 8 regions found (top, bottom, top_2, top_3, bottom_2, head, top_4, band): model_regions.glb has one material per part; in model_regions_tint.glb each part's colour is one setting
+
+--- engine output ---
+- body: V=69522 F=139040 watertight genus=0 pieces=1 vol=0.07506 area=1.7008 bbox=[-0.180,-0.516,0.001]..[0.192,0.516,1.198] size=[0.372,1.031,1.197] voxel=0.0060 5047ms
+skeleton: 16 bones: spine_1, spine_2, neck, head, clavicle_l, arm_1_l, arm_2_l, leg_1_l, leg_2_l, leg_3_l, clavicle_r, arm_1_r, arm_2_r, leg_1_r, leg_2_r, leg_3_r
+pose: arms_down
+pose: walk
+ok in 6680 ms

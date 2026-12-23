@@ -1,0 +1,17 @@
+- model box: length 1.708 m, width 0.908 m, height 1.300 m (quadruped)
+- the -45° picture colours the model but does not shape it (four legs; it agrees 100% with the front and side outlines, moved -6.9 cm sideways to fit)
+- the 45° picture colours the model but does not shape it (four legs; it agrees 100% with the front and side outlines, moved 5.3 cm sideways to fit)
+- no usable RIGHT view, so the right side is painted from the LEFT view, mirrored
+- skeleton (quadruped): front legs at x=0.234, back legs at x=-0.454, belly z=0.268, back z=1.243, leg spacing y=±0.252/±0.259
+- 28 bone joints were thinned to stay inside the outlines
+- four-legged body: round in section (a barrel along the body, as wide as fits inside the front and back outlines)
+- no top picture, so the body's outline from above was worked out from the front, back and side pictures (top_hull_mask.png)
+- sculpta built the model in 28.7 s
+- 3 regions found (bottom, head, hair): model_regions.glb has one material per part; in model_regions_tint.glb each part's colour is one setting
+
+--- engine output ---
+- body: V=124536 F=249076 watertight genus=2 pieces=1 vol=0.81807 area=6.2144 bbox=[-0.844,-0.435,0.008]..[0.829,0.440,1.268] size=[1.673,0.876,1.260] voxel=0.0085 26302ms
+skeleton: 20 bones: spine_1, spine_2, neck_1, neck_2, head, tail_1, tail_2, tail_3, fleg_1_l, fleg_2_l, fleg_3_l, hleg_1_l, hleg_2_l, hleg_3_l, fleg_1_r, fleg_2_r, fleg_3_r, hleg_1_r, hleg_2_r, hleg_3_r
+pose: walk
+pose: look
+ok in 28055 ms

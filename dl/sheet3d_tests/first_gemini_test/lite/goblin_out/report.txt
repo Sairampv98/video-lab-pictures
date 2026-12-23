@@ -1,0 +1,19 @@
+- model box: length 0.263 m, width 1.047 m, height 1.200 m (biped)
+- the -45° picture agrees with the front and side outlines 100%, moved -0.6 cm sideways to fit
+- the 45° picture agrees with the front and side outlines 100%, moved 1.6 cm sideways to fit
+- 2 picture(s) taken at an angle used for shape and colour: -45°, 45°
+- skeleton (biped): crotch z=0.412, neck z=0.951, shoulders z=0.869 y=±0.145, hands at y=±0.502 z=0.529, feet y=±0.117
+- 16 bone joints were thinned to stay inside the outlines
+- face template: a nose 6.6 cm long standing out 2.3 cm, taken out of the side outline and added back narrow
+- sculpta built the model in 5.9 s
+- 7 regions found (top, bottom, top_2, top_3, skin, bottom_2, head): model_regions.glb has one material per part; in model_regions_tint.glb each part's colour is one setting
+
+--- engine output ---
+- body: V=52202 F=104420 watertight genus=7 pieces=3 vol=0.04429 area=1.2717 bbox=[-0.130,-0.506,0.001]..[0.132,0.506,1.198] size=[0.262,1.012,1.197] voxel=0.0060 2843ms
+- hand_l: V=31711 F=63418 watertight genus=0 pieces=1 vol=0.00024 area=0.0276 bbox=[-0.051,0.357,0.508]..[0.025,0.481,0.668] size=[0.075,0.124,0.161] voxel=0.0012 643ms
+- hand_r: V=26044 F=52084 watertight genus=0 pieces=1 vol=0.00024 area=0.0276 bbox=[-0.051,-0.481,0.508]..[0.025,-0.357,0.668] size=[0.075,0.124,0.161] voxel=0.0012 483ms
+skeleton: 50 bones: spine_1, spine_2, clavicle_l, arm_1_l, arm_2_l, hand_l, grip_l, clavicle_r, arm_1_r, arm_2_r, hand_r, grip_r, neck, head, leg_1_l, leg_2_l, leg_3_l, leg_1_r, leg_2_r, leg_3_r, index_1_l, index_2_l, index_3_l, middle_1_l, middle_2_l, middle_3_l, ring_1_l, ring_2_l, ring_3_l, pinky_1_l, pinky_2_l, pinky_3_l, thumb_1_l, thumb_2_l, thumb_3_l, index_1_r, index_2_r, index_3_r, middle_1_r, middle_2_r, middle_3_r, ring_1_r, ring_2_r, ring_3_r, pinky_1_r, pinky_2_r, pinky_3_r, thumb_1_r, thumb_2_r, thumb_3_r
+pose: arms_down
+pose: walk
+WARN: part 'body' has 3 separate pieces; blend them or give each its own name
+ok in 5294 ms

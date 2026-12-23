@@ -1,0 +1,10 @@
+- top view turned 90 degrees to line up with the side view
+- model box: length 0.544 m, width 0.834 m, height 0.550 m (prop)
+- top view fills 90% of its box, so the prop is built as straight outlines with sculta (choose with --engine sculta|sculpta)
+- sculta built the model in 0.1 s
+
+--- engine output ---
+OK [28.12ms] parts=1
+- prop: V=891 F=1778 WT=ok NM=0 B=0 g=0 vol=0.201 bbox=[-0.27,-0.42,-0.00]..[0.27,0.42,0.55] size=[0.54,0.83,0.55]
+  tags: side(1778)
+diff: +prop (vol=0.201)

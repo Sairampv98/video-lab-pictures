@@ -1,0 +1,8 @@
+z_hawk_old rc 0  front 93.7 80.9% back 92.1 87.2% left 97.4 57.2% right 97.3 57.6% a45 78.0 56.7% a-45 78.2 58.0% a135 75.1 48.6% a-135 75.2 50.3% top 89.6 82.2% mean 86.3 64.3% (goal 90% or more) 
+z_hawk_swap rc 0  front 95.5 89.9% back 95.0 92.9% left 95.9 78.4% right 95.4 77.9% a45 77.8 57.3% a-45 77.7 59.2% a135 75.2 55.9% a-135 75.4 56.3% top 88.7 75.7% mean 86.3 71.5% (goal 90% or more) 
+z_dino_old rc 0  front 97.9 93.4% back 96.5 90.1% left 97.5 89.2% right 97.3 90.8% a45 83.9 72.3% a-45 84.0 72.5% a135 81.4 76.0% a-135 81.4 77.5% top 81.7 85.6% mean 89.1 83.0% (goal 90% or more) 
+z_dino_new rc 0  front 97.3 89.7% back 96.7 83.7% left 97.4 86.8% right 97.4 87.8% a45 81.1 67.0% a-45 80.9 68.4% a135 71.3 66.8% a-135 71.4 57.2% top 92.1 91.4% mean 87.3 77.6% (goal 90% or more) 
+z_person_new rc 0  front 97.6 94.8% back 97.2 97.0% left 98.1 82.4% right 97.6 81.9% a45 78.3 67.6% a-45 78.3 67.3% a135 82.5 81.6% a-135 82.7 81.3% top 55.4 44.2% mean 85.3 77.6% (goal 90% or more) 
+z_fox_new rc 0  front 98.0 91.3% back 90.8 85.5% left 97.4 96.9% right 96.7 97.5% a45 79.3 71.4% a-45 78.3 69.8% a135 76.5 71.4% a-135 76.8 73.3% top 91.5 87.2% mean 87.3 82.7% (goal 90% or more) 
+z_dragon_new rc 0  front 95.0 89.3% back 94.0 91.3% left 97.3 92.3% right 97.5 92.6% a45 70.5 74.5% a-45 70.3 73.4% a135 76.7 57.5% a-135 76.5 58.2% top 96.4 90.4% mean 86.0 79.9% (goal 90% or more) 
+p_hawk_swap rc 0  front 91.9 91.9% back 91.6 82.8% left 90.7 77.4% right 90.7 76.1% a45 78.7 60.2% a-45 78.4 58.5% a135 73.2 60.9% a-135 73.5 60.1% top 87.4 70.3% mean 84.0 70.9% (goal 90% or more) 

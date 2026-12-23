@@ -1,0 +1,8 @@
+z_dino_old|--character --kind biped|2.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/dino_old/@.jpg|
+z_dino_new|--character --kind biped|2.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/dino_new/@.jpg|
+z_hawk_old|--character --kind biped|0.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/hawk_old/@.jpg|
+z_hawk_swap|--character --kind biped|0.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/hawk_swap/@.jpg|
+z_person_new|--character --kind biped|1.75|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/two_legs_new/@.jpg|
+z_dragon_new|--character --kind quadruped|0.9|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/wings_new/@.jpg|
+z_fox_new|--character --kind quadruped|0.6|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/four_legs_new/@.jpg|
+p_hawk_swap|--character --kind biped|0.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/hawk_swap/@.jpg|45 -45 135 -135

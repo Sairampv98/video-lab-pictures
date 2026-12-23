@@ -1,0 +1,12 @@
+p_person_old|--character --kind biped|1.75|studio/samples/sheet3d/two_legs/pictures/@.jpg|45 -45 135 -135
+p_person_new|--character --kind biped|1.75|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/two_legs_new/@.jpg|45 -45 135 -135
+p_fox_old|--character --kind quadruped|0.6|studio/samples/sheet3d/four_legs/pictures/@.jpg|45 -45 135 -135
+p_fox_new|--character --kind quadruped|0.6|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/four_legs_new/@.jpg|45 -45 135 -135
+p_dragon_old|--character --kind quadruped|0.9|studio/samples/sheet3d/wings/pictures/@.jpg|45 -45 135 -135
+p_dragon_new|--character --kind quadruped|0.9|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/wings_new/@.jpg|45 -45 135 -135
+p_chest_old|--prop|0.55|studio/samples/sheet3d/prop_chest/pictures/@.jpg|
+p_chest_new|--prop|0.55|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/prop_chest_new/@.jpg|
+p_dino_old|--character --kind biped|2.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/dino_old/@.jpg|45 -45 135 -135
+p_dino_new|--character --kind biped|2.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/dino_new/@.jpg|45 -45 135 -135
+p_hawk_old|--character --kind biped|0.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/hawk_old/@.jpg|45 -45 135 -135
+p_hawk_new|--character --kind biped|0.5|C:/Users/user/AppData/Local/Temp/claude/s/268501923159/scratchpad/k8/hawk_new/@.jpg|45 -45 135 -135

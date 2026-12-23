@@ -1,0 +1,12 @@
+p_person_new rc 0  front 97.3 93.4% back 97.1 97.5% left 97.9 83.3% right 97.5 84.5% a45 79.0 72.1% a-45 78.8 72.4% a135 82.9 82.8% a-135 83.1 82.3% top 54.6 38.1% mean 85.4 78.5% (goal 90% or more) 
+p_person_old rc 0  front 95.5 94.9% back 95.4 96.5% left 93.7 84.4% right 93.6 85.6% a45 77.6 79.9% a-45 77.6 78.7% a135 78.1 84.3% a-135 78.2 84.7% top 71.7 70.8% mean 84.6 84.4% (goal 90% or more) 
+p_fox_old rc 0  front 97.0 94.7% back 88.5 85.3% left 96.9 95.9% right 96.6 96.6% a45 81.8 72.6% a-45 82.2 74.2% a135 76.4 70.4% a-135 76.1 72.7% top 94.5 83.4% mean 87.8 82.9% (goal 90% or more) 
+p_fox_new rc 0  front 98.0 92.4% back 90.8 86.1% left 97.4 96.7% right 96.7 96.8% a45 79.3 73.7% a-45 78.3 73.4% a135 76.5 75.4% a-135 76.8 76.7% top 91.5 85.5% mean 87.3 84.1% (goal 90% or more) 
+p_chest_old rc 0  front 99.6 97.9% back 99.9 93.8% left 99.4 99.6% right 99.6 99.2% a45 79.9 82.5% a-45 80.0 74.1% a135 79.9 80.9% a-135 79.9 75.7% top 99.7 93.8% mean 90.9 88.6% (goal 90% or more) 
+p_chest_new rc 0  front 98.4 91.6% back 98.2 93.6% left 98.8 93.1% right 98.3 93.8% a45 81.8 83.5% a-45 81.5 77.3% a135 81.4 88.0% a-135 81.7 82.2% top 88.2 65.5% mean 89.8 85.4% (goal 90% or more) 
+p_dino_old rc 0  front 97.9 95.8% back 96.5 82.8% left 97.5 80.0% right 97.3 82.1% a45 83.9 72.3% a-45 84.0 70.8% a135 81.4 71.2% a-135 81.4 72.1% top 81.7 82.8% mean 89.1 78.9% (goal 90% or more) 
+p_dino_new rc 0  front 97.3 93.8% back 96.7 75.0% left 97.4 76.7% right 97.4 77.1% a45 81.1 67.8% a-45 80.9 70.8% a135 71.3 70.3% a-135 71.4 54.5% top 92.1 87.0% mean 87.3 74.8% (goal 90% or more) 
+p_dragon_new rc 0  front 95.0 92.1% back 94.0 89.4% left 97.3 91.6% right 97.5 91.7% a45 70.5 74.4% a-45 70.3 74.1% a135 76.7 57.8% a-135 76.5 56.8% top 96.4 90.9% mean 86.0 79.9% (goal 90% or more) 
+p_dragon_old rc 0  front 96.5 91.2% back 95.0 92.1% left 97.5 89.6% right 97.3 88.5% a45 80.0 71.3% a-45 80.2 72.3% a135 79.2 57.7% a-135 79.0 57.0% top 97.6 88.8% mean 89.2 78.7% (goal 90% or more) 
+p_hawk_old rc 0  front 91.1 81.4% back 89.9 87.0% left 95.0 58.2% right 94.8 57.8% a45 77.8 57.7% a-45 78.1 56.9% a135 76.8 58.6% a-135 76.9 58.4% top 89.2 59.7% mean 85.5 64.0% (goal 90% or more) 
+p_hawk_new rc 0  front 94.9 95.5% back 94.6 82.4% left 92.3 79.1% right 92.3 77.4% a45 79.7 62.6% a-45 79.3 61.3% a135 58.4 49.0% a-135 58.2 47.3% top 87.5 69.5% mean 81.9 69.3% (goal 90% or more) 
