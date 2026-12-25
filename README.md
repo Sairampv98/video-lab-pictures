@@ -16,6 +16,7 @@ both clones side by side):
 | `dl/sheet3d_tests/animator` | the lion (bhasuraka) and the hare (shashaka), with the `script.json` that holds their heights |
 | `dl/sheet3d_tests/sheets` | character sheets, among them the second person (`two_legs_new`) |
 | `dl/sheet3d_tests/styles`, `cc0_pictures`, `first_gemini_test` | the picture tests: styles, CC0 subjects, the first sheets |
+| `dl/godot_plugin_tests` | pictures of the Godot plugin's tests: the cyclops with clothes made piece by piece (`cyclops/pictures`: each garment alone, with its mask), and a face whose shapes move with a dent and a beard (old above, new below) |
 | `dl/sheet3d_tests/repaint`, `generators`, `blender`, `models` | pictures of the repaint, generator and Blender tests |
 
 Only pictures and their prompts and notes are here: no models, no renders of the test rounds (`round31` to `round34`, `tools/ab`).
