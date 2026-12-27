@@ -23,3 +23,21 @@ both clones side by side):
 
 Only pictures and their prompts and notes are here: no models, no renders of the test rounds (`round31` to `round34`, `tools/ab`).
 Those can be built again with `sheet3d/devtools` of video-lab.
+
+## The five big story videos (zipped)
+
+GitHub takes no file over 100 MB, so these five videos were made smaller with ffmpeg (H.264, CRF 28, the same size and length)
+and zipped, one zip each, under `reviews/story-channel/`:
+
+| Zip | Video inside | Size of the original |
+|---|---|---|
+| `long1/delivery/long1_1920x1080.zip` | 79 MB | 378 MB |
+| `long1/delivery/long1_1280x720.zip` | 37 MB | 213 MB |
+| `long1/renders/stage7/long1_stage7_review_720p.zip` | 38 MB | 252 MB |
+| `pilot/delivery/firefly_1080x1920.zip` | 6 MB | 119 MB |
+| `pilot/delivery/ride_1080x1920.zip` | 8 MB | 118 MB |
+
+Each zip is under 95 MB, so none had to be split. Unzip with any zip tool (Windows Explorer, 7-Zip, or `unzip` in Git Bash).
+If a zip is ever split into parts (`name.z01`, `name.z02`, ..., `name.zip`), put all parts in one folder and open `name.zip`
+with 7-Zip, or join them first with `zip -s 0 name.zip --out joined.zip`.
+
