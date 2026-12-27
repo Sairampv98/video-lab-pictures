@@ -18,6 +18,8 @@ both clones side by side):
 | `dl/sheet3d_tests/styles`, `cc0_pictures`, `first_gemini_test` | the picture tests: styles, CC0 subjects, the first sheets |
 | `dl/godot_plugin_tests` | pictures of the Godot plugin's tests: the cyclops with clothes made piece by piece (`cyclops/pictures`: each garment alone, with its mask), and a face whose shapes move with a dent and a beard (old above, new below) |
 | `dl/sheet3d_tests/repaint`, `generators`, `blender`, `models` | pictures of the repaint, generator and Blender tests |
+| `reviews/` | pictures and videos made for SAI to look at, from the project's shared folder, under the same paths as there (cloud-studio, phase2, story-channel, youtube-dsa, sheet-to-model, pictures and the rest). Card frames, raw Godot frames, lossless .mkv files and files over 100 MB are left out |
+| `cloud-plugin/` | review pictures and test shots of the cloud-plugin batches of video-lab (43 to 48) |
 
 Only pictures and their prompts and notes are here: no models, no renders of the test rounds (`round31` to `round34`, `tools/ab`).
 Those can be built again with `sheet3d/devtools` of video-lab.
