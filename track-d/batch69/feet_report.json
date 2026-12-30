@@ -1,0 +1,134 @@
+{
+ "walk": {
+  "stand_frames": 38,
+  "slide_mm_per_frame_before": 1.499,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 4.35,
+  "knee_change_deg": 0.92,
+  "knee_fastest_deg_per_frame_before": 10.21,
+  "knee_fastest_deg_per_frame_after": 10.21,
+  "reach_clamped_frames": 0,
+  "on_the_spot_at_mps": 0.745
+ },
+ "jog": {
+  "stand_frames": 6,
+  "slide_mm_per_frame_before": 5.5,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 1.64,
+  "knee_change_deg": 0.19,
+  "knee_fastest_deg_per_frame_before": 41.57,
+  "knee_fastest_deg_per_frame_after": 41.57,
+  "reach_clamped_frames": 0,
+  "on_the_spot_at_mps": 4.763
+ },
+ "run_female": {
+  "stand_frames": 0,
+  "slide_mm_per_frame_before": 0.0,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 0.0,
+  "knee_change_deg": 0.0,
+  "knee_fastest_deg_per_frame_before": 31.64,
+  "knee_fastest_deg_per_frame_after": 31.64,
+  "reach_clamped_frames": 3,
+  "on_the_spot_at_mps": 4.346
+ },
+ "walk_carry": {
+  "stand_frames": 66,
+  "slide_mm_per_frame_before": 2.349,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 8.28,
+  "knee_change_deg": 1.77,
+  "knee_fastest_deg_per_frame_before": 5.67,
+  "knee_fastest_deg_per_frame_after": 5.67,
+  "reach_clamped_frames": 0,
+  "on_the_spot_at_mps": 0.593
+ },
+ "walk_cautious": {
+  "stand_frames": 55,
+  "slide_mm_per_frame_before": 2.755,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 9.56,
+  "knee_change_deg": 1.79,
+  "knee_fastest_deg_per_frame_before": 4.21,
+  "knee_fastest_deg_per_frame_after": 4.21,
+  "reach_clamped_frames": 0,
+  "on_the_spot_at_mps": 0.404
+ },
+ "walk_relaxed": {
+  "stand_frames": 44,
+  "slide_mm_per_frame_before": 2.146,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 5.35,
+  "knee_change_deg": 0.56,
+  "knee_fastest_deg_per_frame_before": 22.45,
+  "knee_fastest_deg_per_frame_after": 22.45,
+  "reach_clamped_frames": 9,
+  "on_the_spot_at_mps": 0.896
+ },
+ "drunk_walk": {
+  "stand_frames": 48,
+  "slide_mm_per_frame_before": 2.367,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 7.97,
+  "knee_change_deg": 0.52,
+  "knee_fastest_deg_per_frame_before": 10.99,
+  "knee_fastest_deg_per_frame_after": 10.99,
+  "reach_clamped_frames": 4,
+  "on_the_spot_at_mps": 0.617
+ },
+ "sprint": {
+  "stand_frames": 0,
+  "slide_mm_per_frame_before": 0.0,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 0.0,
+  "knee_change_deg": 0.0,
+  "knee_fastest_deg_per_frame_before": 44.62,
+  "knee_fastest_deg_per_frame_after": 44.62,
+  "reach_clamped_frames": 3,
+  "on_the_spot_at_mps": 6.403
+ },
+ "crouch_walk": {
+  "stand_frames": 78,
+  "slide_mm_per_frame_before": 2.57,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 12.07,
+  "knee_change_deg": 0.76,
+  "knee_fastest_deg_per_frame_before": 5.03,
+  "knee_fastest_deg_per_frame_after": 5.03,
+  "reach_clamped_frames": 0,
+  "on_the_spot_at_mps": 0.549
+ },
+ "walk_injured": {
+  "stand_frames": 39,
+  "slide_mm_per_frame_before": 2.178,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 5.83,
+  "knee_change_deg": 1.41,
+  "knee_fastest_deg_per_frame_before": 15.53,
+  "knee_fastest_deg_per_frame_after": 15.53,
+  "reach_clamped_frames": 6,
+  "on_the_spot_at_mps": 0.561
+ },
+ "walk_happy": {
+  "stand_frames": 30,
+  "slide_mm_per_frame_before": 4.55,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 1.58,
+  "knee_change_deg": 0.83,
+  "knee_fastest_deg_per_frame_before": 34.83,
+  "knee_fastest_deg_per_frame_after": 34.83,
+  "reach_clamped_frames": 8,
+  "on_the_spot_at_mps": 1.251
+ },
+ "zombie_walk": {
+  "stand_frames": 27,
+  "slide_mm_per_frame_before": 4.364,
+  "slide_mm_per_frame_after": 0.0,
+  "let_go_jump_mm": 7.16,
+  "knee_change_deg": 1.38,
+  "knee_fastest_deg_per_frame_before": 10.75,
+  "knee_fastest_deg_per_frame_after": 10.75,
+  "reach_clamped_frames": 0,
+  "on_the_spot_at_mps": 0.887
+ }
+}
