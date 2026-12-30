@@ -1,0 +1,260 @@
+{
+ "title": "faults made on purpose",
+ "shots": 7,
+ "faults": 9,
+ "ok": false,
+ "by_shot": [
+  {
+   "shot": "good",
+   "subjects": [
+    "hero"
+   ],
+   "shot_type": null,
+   "ground": "floor",
+   "spec_frames": [
+    0,
+    47
+   ],
+   "picture": "thumbs/good_whole.jpg",
+   "faults": []
+  },
+  {
+   "shot": "cut_off",
+   "subjects": [
+    "hero"
+   ],
+   "shot_type": null,
+   "ground": "floor",
+   "spec_frames": [
+    0,
+    47
+   ],
+   "picture": "thumbs/cut_off_whole.jpg",
+   "faults": [
+    {
+     "what": "hero is cut off by the edge of the picture",
+     "kind": "subject",
+     "when_s": "0.00 to 1.96",
+     "seconds": 2.0,
+     "film_frames": [
+      [
+       0,
+       47
+      ]
+     ],
+     "worst": 0.6,
+     "picture": "thumbs/cut_off_00_subject.jpg"
+    }
+   ]
+  },
+  {
+   "shot": "hidden",
+   "subjects": [
+    "hero"
+   ],
+   "shot_type": null,
+   "ground": "floor",
+   "spec_frames": [
+    0,
+    47
+   ],
+   "picture": "thumbs/hidden_whole.jpg",
+   "faults": [
+    {
+     "what": "hero is hidden behind something",
+     "kind": "subject",
+     "when_s": "0.00 to 1.96",
+     "seconds": 2.0,
+     "film_frames": [
+      [
+       0,
+       47
+      ]
+     ],
+     "worst": 1.0,
+     "picture": "thumbs/hidden_00_subject.jpg"
+    }
+   ]
+  },
+  {
+   "shot": "floats",
+   "subjects": [
+    "hero"
+   ],
+   "shot_type": null,
+   "ground": "floor",
+   "spec_frames": [
+    0,
+    47
+   ],
+   "picture": "thumbs/floats_whole.jpg",
+   "faults": [
+    {
+     "what": "crate floats above the ground",
+     "kind": "float",
+     "when_s": "0.00 to 1.96",
+     "seconds": 2.0,
+     "film_frames": [
+      [
+       0,
+       47
+      ]
+     ],
+     "worst": 0.4,
+     "picture": "thumbs/floats_00_float.jpg"
+    }
+   ]
+  },
+  {
+   "shot": "through",
+   "subjects": [
+    "hero"
+   ],
+   "shot_type": null,
+   "ground": "floor",
+   "spec_frames": [
+    0,
+    47
+   ],
+   "picture": "thumbs/through_whole.jpg",
+   "faults": [
+    {
+     "what": "hero and crate go through each other",
+     "kind": "through",
+     "when_s": "1.29 to 1.96",
+     "seconds": 0.71,
+     "film_frames": [
+      [
+       31,
+       47
+      ]
+     ],
+     "worst": 0.588,
+     "picture": "thumbs/through_00_through.jpg"
+    }
+   ]
+  },
+  {
+   "shot": "flicker",
+   "subjects": [
+    "hero"
+   ],
+   "shot_type": null,
+   "ground": "floor",
+   "spec_frames": [
+    0,
+    47
+   ],
+   "picture": "thumbs/flicker_whole.jpg",
+   "faults": [
+    {
+     "what": "the picture flickers for one frame",
+     "kind": "flicker",
+     "when_s": "0.42",
+     "seconds": 0.04,
+     "film_frames": [
+      [
+       10,
+       10
+      ]
+     ],
+     "worst": 0.0,
+     "picture": "thumbs/flicker_00_flicker.jpg"
+    },
+    {
+     "what": "a part of the picture flickers for one frame",
+     "kind": "flicker",
+     "when_s": "0.83",
+     "seconds": 0.04,
+     "film_frames": [
+      [
+       20,
+       20
+      ]
+     ],
+     "worst": 0.0,
+     "picture": "thumbs/flicker_01_flicker.jpg"
+    }
+   ]
+  },
+  {
+   "shot": "stutter_blank_jump",
+   "subjects": [
+    "hero"
+   ],
+   "shot_type": null,
+   "ground": "floor",
+   "spec_frames": [
+    0,
+    47
+   ],
+   "picture": "thumbs/stutter_blank_jump_whole.jpg",
+   "faults": [
+    {
+     "what": "a blank frame",
+     "kind": "blank",
+     "when_s": "1.67",
+     "seconds": 0.04,
+     "film_frames": [
+      [
+       40,
+       40
+      ]
+     ],
+     "worst": 0.0,
+     "picture": "thumbs/stutter_blank_jump_00_blank.jpg"
+    },
+    {
+     "what": "the picture jumps",
+     "kind": "jump",
+     "when_s": "1.25",
+     "seconds": 0.04,
+     "film_frames": [
+      [
+       30,
+       30
+      ]
+     ],
+     "worst": 0.0,
+     "picture": "thumbs/stutter_blank_jump_01_jump.jpg"
+    },
+    {
+     "what": "a frame repeats while the picture moves (a stutter)",
+     "kind": "stutter",
+     "when_s": "1.08",
+     "seconds": 0.04,
+     "film_frames": [
+      [
+       26,
+       26
+      ]
+     ],
+     "worst": 0.0,
+     "picture": "thumbs/stutter_blank_jump_02_stutter.jpg"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "cut_off_share": 0.2,
+  "small_share": {
+   "establishing": 0.03,
+   "wide": 0.05,
+   "orbit": 0.05
+  },
+  "small_else": 0.1,
+  "hidden_share": 0.5,
+  "framed_from": {
+   "close": 0.6,
+   "medium": 0.15,
+   "over_shoulder": 0.4
+  },
+  "min_s": 0.25,
+  "float_m": 0.05,
+  "sink_m": 0.08,
+  "through_m": 0.05,
+  "jump_times_usual": 4.0,
+  "flicker": 12.0,
+  "flicker_tile": 10.0
+ }
+}

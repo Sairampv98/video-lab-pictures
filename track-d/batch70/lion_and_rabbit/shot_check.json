@@ -1,0 +1,160 @@
+{
+ "title": "linux_run",
+ "shots": 8,
+ "faults": 1,
+ "ok": false,
+ "by_shot": [
+  {
+   "shot": "s01",
+   "subjects": [
+    "bhasuraka"
+   ],
+   "shot_type": "establishing",
+   "ground": "land",
+   "spec_frames": [
+    0,
+    153
+   ],
+   "picture": "thumbs/s01_whole.jpg",
+   "faults": []
+  },
+  {
+   "shot": "s02",
+   "subjects": [
+    "bhasuraka"
+   ],
+   "shot_type": "medium",
+   "ground": "land",
+   "spec_frames": [
+    17,
+    186
+   ],
+   "picture": "thumbs/s02_whole.jpg",
+   "faults": []
+  },
+  {
+   "shot": "s03",
+   "subjects": [
+    "bhasuraka",
+    "forest_deer"
+   ],
+   "shot_type": "two_shot",
+   "ground": "land",
+   "spec_frames": [
+    14,
+    221
+   ],
+   "picture": "thumbs/s03_whole.jpg",
+   "faults": []
+  },
+  {
+   "shot": "s04",
+   "subjects": [
+    "bhasuraka",
+    "shashaka"
+   ],
+   "shot_type": "wide",
+   "ground": "land",
+   "spec_frames": [
+    14,
+    193
+   ],
+   "picture": "thumbs/s04_whole.jpg",
+   "faults": []
+  },
+  {
+   "shot": "s05",
+   "subjects": [
+    "shashaka"
+   ],
+   "shot_type": "over_shoulder",
+   "ground": "land",
+   "spec_frames": [
+    14,
+    216
+   ],
+   "picture": "thumbs/s05_whole.jpg",
+   "faults": []
+  },
+  {
+   "shot": "s06",
+   "subjects": [
+    "bhasuraka",
+    "shashaka"
+   ],
+   "shot_type": "establishing",
+   "ground": "land",
+   "spec_frames": [
+    12,
+    154
+   ],
+   "picture": "thumbs/s06_whole.jpg",
+   "faults": [
+    {
+     "what": "shashaka is hidden behind something",
+     "kind": "subject",
+     "when_s": "4.62 to 6.42",
+     "seconds": 1.83,
+     "film_frames": [
+      [
+       1074,
+       1117
+      ]
+     ],
+     "worst": 1.0,
+     "picture": "thumbs/s06_00_subject.jpg"
+    }
+   ]
+  },
+  {
+   "shot": "s07",
+   "subjects": [
+    "bhasuraka"
+   ],
+   "shot_type": "close",
+   "ground": "land",
+   "spec_frames": [
+    14,
+    191
+   ],
+   "picture": "thumbs/s07_whole.jpg",
+   "faults": []
+  },
+  {
+   "shot": "s08",
+   "subjects": [
+    "shashaka"
+   ],
+   "shot_type": "orbit",
+   "ground": "land",
+   "spec_frames": [
+    10,
+    177
+   ],
+   "picture": "thumbs/s08_whole.jpg",
+   "faults": []
+  }
+ ],
+ "rules": {
+  "cut_off_share": 0.2,
+  "small_share": {
+   "establishing": 0.03,
+   "wide": 0.05,
+   "orbit": 0.05
+  },
+  "small_else": 0.1,
+  "hidden_share": 0.5,
+  "framed_from": {
+   "close": 0.6,
+   "medium": 0.15,
+   "over_shoulder": 0.4
+  },
+  "min_s": 0.25,
+  "float_m": 0.05,
+  "sink_m": 0.08,
+  "through_m": 0.05,
+  "jump_times_usual": 4.0,
+  "flicker": 12.0,
+  "flicker_tile": 10.0
+ }
+}
